@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artur dos Santos Siqueira | Desenvolvedor</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    header h1 {
+      font-size: 28px;
+      color: #38bdf8;
+    }
+
+    header p {
+      font-size: 16px;
+      margin-top: 5px;
+      color: #94a3b8;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      border-top: 2px solid #38bdf8;
+      margin-top: 40px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px;
+      background: #38bdf8;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Artur dos Santos Siqueira</h1>
+  <p>Desenvolvedor Web & Python</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Meu nome é Artur dos Santos Siqueira, sou desenvolvedor Web e programador em Python. Tenho foco em criar soluções modernas, funcionais e eficientes para a internet.</p>
+    <p>Atualmente estou em busca de oportunidades como freelancer para desenvolver projetos e ajudar empresas e pessoas a crescerem no mundo digital.</p>
+  </div>
+
+  <div class="card">
+    <h2>Habilidades</h2>
+    <p>• HTML, CSS e JavaScript</p>
+    <p>• Python</p>
+    <p>• Criação de sites responsivos</p>
+    <p>• Desenvolvimento de sistemas web</p>
+  </div>
+
+  <div class="card">
+    <h2>Contato</h2>
+    <p>Email: utilidadesat@gmail.com</p>
+    <p>Telefone: (31) 97320-5234</p>
+
+    <a href="mailto:utilidadesat@gmail.com" class="btn">Enviar Email</a>
+  </div>
+
+  <div class="card">
+    <h2>Fale Comigo</h2>
+    <form id="formContato">
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu email" required>
+      <textarea rows="5" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="msg"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 - Artur dos Santos Siqueira | Desenvolvedor Freelancer</p>
+</footer>
+
+<script>
+  const form = document.getElementById('formContato');
+  const msg = document.getElementById('msg');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    msg.innerText = 'Mensagem enviada com sucesso! (simulação)';
+    msg.style.color = '#22c55e';
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
